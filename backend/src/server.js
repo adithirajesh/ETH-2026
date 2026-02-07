@@ -41,6 +41,8 @@ app.get('/test', async (req, res) => {
 
 app.post('/submit', async(req,res) => {
     try{
+        // removeable, for debug
+        console.log("SUBMIT: ", req.body);
         const {address, data} = req.body;
         const hash1 = ethers.keccak256(ethers.toUtf8Bytes(JSON.stringify(data)));
         const hash2 = ethers.keccak256(
