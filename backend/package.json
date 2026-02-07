@@ -1,6 +1,7 @@
 {
   "name": "healthcredentials-backend",
   "version": "1.0.0",
+  "type":"module",
   "description": "Backend API for HealthCredentials on Flare",
   "main": "src/server.js",
   "scripts": {

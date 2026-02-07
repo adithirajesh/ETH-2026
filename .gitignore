@@ -13,6 +13,7 @@ build/
 dist/
 backend/build/
 frontend/build/
+frontend/
 
 # Hardhat files
 cache/
